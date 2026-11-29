@@ -24,9 +24,9 @@ const QUAD_BOTTOM_LEFT: Array[PackedScene] = [
 ]
 
 const QUAD_BOTTOM_RIGHT: Array[PackedScene] = [
-	preload("res://11_5_f.tscn"),
+	preload("res://11-5-frog.tscn"),
 	preload("res://11_5_o.tscn"),
-	preload("res://11_5_c.tscn")
+	preload("res://11_5_q.tscn")
 ]
 
 # Drag your Marker2D nodes here in the Inspector

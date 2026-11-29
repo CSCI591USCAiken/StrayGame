@@ -78,10 +78,6 @@ region = Rect2(352, 64, 32, 32)
 atlas = ExtResource("1_ohsfj")
 region = Rect2(352, 64, 32, 32)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_jjphl"]
-atlas = ExtResource("1_ohsfj")
-region = Rect2(384, 64, 32, 32)
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_qsesc"]
 atlas = ExtResource("1_ohsfj")
 region = Rect2(416, 64, 32, 32)
@@ -188,9 +184,6 @@ animations = [{
 "texture": SubResource("AtlasTexture_7jq7e")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_jjphl")
-}, {
-"duration": 1.0,
 "texture": SubResource("AtlasTexture_qsesc")
 }, {
 "duration": 1.0,
@@ -215,6 +208,5 @@ shape = SubResource("RectangleShape2D_xvpkc")
 texture_filter = 1
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_xypg8")
-animation = &"idlRest"
+animation = &"run"
 autoplay = "idle"
-frame_progress = 0.34181866
