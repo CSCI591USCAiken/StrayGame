@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://yobptkeb1fwj" path="res://triceratops/PNG/Tricer_Run.png" id="4_ly2ds"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2wx1o"]
-size = Vector2(20, 21.666668)
+size = Vector2(17.333334, 16.333334)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_sr0f4"]
 atlas = ExtResource("1_rafk3")
@@ -227,11 +227,10 @@ scale = Vector2(3, 3)
 script = ExtResource("1_6pdw4")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1754378820]
-position = Vector2(0, 0.8333335)
+position = Vector2(4.7683716e-07, -0.16666722)
 shape = SubResource("RectangleShape2D_2wx1o")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1962153089]
 sprite_frames = SubResource("SpriteFrames_xypg8")
-animation = &"idlRest"
+animation = &"idle"
 autoplay = "idle"
-frame_progress = 0.19815859

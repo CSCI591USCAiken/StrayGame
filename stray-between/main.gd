@@ -1,5 +1,9 @@
 extends Node2D # Attached to the root node of your main scene
 
+# --- Preload your two world scenes ---
+const REAL_WORLD_SCENE: PackedScene = preload("res://realWorld.tscn")
+const WARPED_WORLD_SCENE: PackedScene = preload("res://warpedWorld.tscn")
+
 # --- Set the X and Y coordinates where your quadrants divide ---
 @export var split_x: float = 1152.0
 @export var split_y: float = 648.0
@@ -36,20 +40,45 @@ const QUAD_BOTTOM_RIGHT: Array[PackedScene] = [
 @export var center_bottom_left: Marker2D
 @export var center_bottom_right: Marker2D
 
+@onready var world_container: Node2D = $WorldContainer
 @onready var camera: Camera2D = $Camera2D
 @onready var end_screen: CanvasLayer = $EndScreen
 
+var current_world_node: Node2D = null
 var current_player: CharacterBody2D = null
 var current_quadrant: String = ""
 var camera_tween: Tween
+var is_warped: bool = false
 
 func _ready() -> void:
-	var start_pos := spawn_point.global_position if spawn_point else Vector2.ZERO
+	# 1. Start in realWorld.tscn
+	_load_world(REAL_WORLD_SCENE)
 	
-	# Automatically figure out which quadrant spawn_point starts in
+	# 2. Spawn character and set camera
+	var start_pos := spawn_point.global_position if spawn_point else Vector2.ZERO
 	current_quadrant = _get_quadrant_at(start_pos)
 	_apply_quadrant_instant(current_quadrant, start_pos)
 	end_screen.hide()
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("warp_reality"):
+		toggle_reality()
+
+func toggle_reality() -> void:
+	is_warped = !is_warped
+	if is_warped:
+		_load_world(WARPED_WORLD_SCENE)
+	else:
+		_load_world(REAL_WORLD_SCENE)
+
+func _load_world(world_scene: PackedScene) -> void:
+	# Remove the previous world if one exists
+	if is_instance_valid(current_world_node):
+		current_world_node.queue_free()
+		
+	# Instantiate and add the new world inside WorldContainer
+	current_world_node = world_scene.instantiate() as Node2D
+	world_container.add_child(current_world_node)
 
 func _on_end_trigger_body_entered(body: Node2D):
 	if body == current_player:
@@ -151,3 +180,7 @@ func slide_camera_to(target_pos: Vector2) -> void:
 	camera_tween.tween_property(camera, "global_position", target_pos, 0.45)\
 		.set_trans(Tween.TRANS_CUBIC)\
 		.set_ease(Tween.EASE_OUT)
+
+
+func _on_stray_pressed() -> void:
+	toggle_reality()
