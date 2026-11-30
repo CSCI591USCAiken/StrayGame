@@ -1,37 +1,48 @@
 [gd_scene format=3 uid="uid://dfeqn6mcf52os"]
 
 [ext_resource type="Script" uid="uid://cksu30sjyaoim" path="res://11_5_tri.gd" id="1_6pdw4"]
-[ext_resource type="Texture2D" uid="uid://cdltmom1xesqm" path="res://triceratops/PNG/Tricer_Move.png" id="1_rafk3"]
 [ext_resource type="Texture2D" uid="uid://weopbd0n3xfa" path="res://triceratops/PNG/Tricer_Idle.png" id="2_6pdw4"]
 [ext_resource type="Texture2D" uid="uid://cl5y02bng1ejk" path="res://triceratops/PNG/Tricer_Jump.png" id="3_e88ip"]
 [ext_resource type="Texture2D" uid="uid://yobptkeb1fwj" path="res://triceratops/PNG/Tricer_Run.png" id="4_ly2ds"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2wx1o"]
-size = Vector2(20, 21.666668)
+size = Vector2(20, 18)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rafk3"]
+atlas = ExtResource("2_6pdw4")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6pdw4"]
+atlas = ExtResource("2_6pdw4")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e88ip"]
+atlas = ExtResource("2_6pdw4")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ly2ds"]
+atlas = ExtResource("2_6pdw4")
+region = Rect2(48, 0, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_sr0f4"]
-atlas = ExtResource("1_rafk3")
-region = Rect2(7, 0, 17, 24)
+atlas = ExtResource("2_6pdw4")
+region = Rect2(64, 0, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2sbk1"]
-atlas = ExtResource("1_rafk3")
-region = Rect2(39, 0, 17, 24)
+atlas = ExtResource("2_6pdw4")
+region = Rect2(80, 0, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_t5j6m"]
-atlas = ExtResource("1_rafk3")
-region = Rect2(71, 0, 17, 24)
+atlas = ExtResource("2_6pdw4")
+region = Rect2(96, 0, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_4082w"]
-atlas = ExtResource("1_rafk3")
-region = Rect2(103, 0, 17, 24)
+atlas = ExtResource("2_6pdw4")
+region = Rect2(112, 0, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_xraj5"]
-atlas = ExtResource("1_rafk3")
-region = Rect2(135, 0, 17, 24)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_10ckw"]
-atlas = ExtResource("1_rafk3")
-region = Rect2(167, 0, 17, 24)
+atlas = ExtResource("2_6pdw4")
+region = Rect2(128, 0, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nf6nd"]
 atlas = ExtResource("2_6pdw4")
@@ -121,6 +132,18 @@ region = Rect2(80, 0, 16, 16)
 animations = [{
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_rafk3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6pdw4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e88ip")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ly2ds")
+}, {
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_sr0f4")
 }, {
 "duration": 1.0,
@@ -134,9 +157,6 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_xraj5")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_10ckw")
 }],
 "loop": 1,
 "name": &"idlRest",
@@ -227,11 +247,10 @@ scale = Vector2(3, 3)
 script = ExtResource("1_6pdw4")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1754378820]
-position = Vector2(0, 0.8333335)
+position = Vector2(0, -1.0000002)
 shape = SubResource("RectangleShape2D_2wx1o")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1962153089]
 sprite_frames = SubResource("SpriteFrames_xypg8")
 animation = &"idlRest"
 autoplay = "idle"
-frame_progress = 0.40068647
