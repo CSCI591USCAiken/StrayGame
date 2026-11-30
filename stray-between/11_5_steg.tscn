@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cdsgyhtxr0gjb"]
 
 [ext_resource type="Texture2D" uid="uid://dwxxj27knfngy" path="res://stegosaurus/PNG/Stego_Move.png" id="1_4grqw"]
+[ext_resource type="Script" uid="uid://b7yd7xjr5mf22" path="res://11_5_steg.gd" id="1_omcv1"]
 [ext_resource type="Texture2D" uid="uid://c3vhl2n2uts5l" path="res://stegosaurus/PNG/Stego_Idle.png" id="2_omcv1"]
 [ext_resource type="Texture2D" uid="uid://ci2sddkrsbs8o" path="res://stegosaurus/PNG/Stego_Jump.png" id="3_xaqtr"]
 [ext_resource type="Texture2D" uid="uid://j1hkp2686i8d" path="res://stegosaurus/PNG/Stego_Run.png" id="4_13kxv"]
@@ -229,6 +230,7 @@ animations = [{
 [node name="11-5-steg" type="CharacterBody2D" unique_id=247483420]
 texture_filter = 1
 scale = Vector2(5, 5)
+script = ExtResource("1_omcv1")
 
 [node name="CharacterBody2D" type="CollisionShape2D" parent="." unique_id=569839010]
 shape = SubResource("RectangleShape2D_xypg8")
