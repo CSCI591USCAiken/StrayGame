@@ -1,0 +1,53 @@
+/*  Style sheet for Stray Between website */
+
+/* Navigation Styling */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 25px;
+    gap: 40px;
+    background-color: rgba(2, 97, 39, 0.5);
+}
+
+nav a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.logo, #navstray {
+    height: 50px;
+    width: auto;
+    align-items: flex-start;
+}
+
+/* Body Styling */
+body {
+    /* Center all section elements */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 100px;
+    background-color: #002B18;
+
+}
+
+main {
+    flex: 1;
+}
+
+/* Footer Styling */
+footer {
+    position: fixed;
+    bottom: 0;
+    text-align: center;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 25px;
+    gap: 40px;
+}
+

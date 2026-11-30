@@ -1,47 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
 
-    <!-- HEAD -->
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title> STRAY BETWEEN </title>
-        <!-- CSS stylesheet? -->
-    </head>
+<!-- HEAD -->
 
-    <!-- HEADER -->
-    <header> 
-        <strong> STRAY BETWEEN </strong>
-        <nav>
-            <a href="#about"> ABOUT </a>
-            <a href="#play"> PLAY </a>
-            <a href="#gameplay"> GAMEPLAY </a>
-            <a href="#howto"> TUTORIAL </a>
-            <a href="#features"> FEATURES </a>
-            <a href="#documents"> DOCUMENTS </a>
-            <a href="#feedback"> FEEDBACK </a>
-        </nav>
-    </header>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Stray Between - A game about a lab escapee navigating a maze">
+    <title> STRAY BETWEEN </title>
+    <link rel="stylesheet" href="styles.css">
+</head>
 
-    <!-- BODY -->
-    <body>
-        
+<!-- HEADER -->
+<header>
+    <nav>
+        <strong id="navstray"> STRAY BETWEEN </strong>
+        <img src="imgs/image.webp" class="logo">
+        <a href="#aboutsection "> ABOUT </a>
+        <a href="#playsection"> PLAY </a>
+        <a href="#videosection"> GAMEPLAY </a>
+        <a href="#featuressection"> FEATURES </a>
+        <a href="#feedbacksection"> FEEDBACK </a>
+        <a href="#documentssection"> DOCUMENTS </a>
+
+    </nav>
+</header>
+
+<!-- BODY -->
+
+<body>
+    <main class="main-content">
+
+        <!-- STRAY BETWEEN IMAGE-->
+        <section id="straybetweenimage">
+            <img src="imgs/straybtwn.jpg" alt="Stray Between" style="width: 100%; height: auto;">
+        </section>
+
         <!-- ABOUT -->
+        <section id="aboutsection" class="section-box">
+            <h2> ABOUT </h2>
+            <p> Stray Between is a 2D puzzle game following an escaped lab subject refered to as "Subject 11-5".
+                Subject 11-5 was a young pup taken from the woods by Vector Institute. Vector Institute is a privately
+                funded research facility involved in manipulating the process of shifting through realities.
+                During an incident at the faclity, Subject 11-5 is presented with a opportunity to escape and takes
+                it. This maze game follows Subject 11-5 as it navigates the maze in hopes of
+                achieving freedom.
+            </p>
+        </section>
 
         <!-- PLAY -->
+        <section id="playsection" class="section-box">
+            <h2> PLAY </h2>
+            <p> Play Stray Between and help Subject 11-5 escape the maze. </p>
+
+            <!-- Game container -->
+            <div id="game-container">
+                <!-- Game will be embedded here -->
+                <a class="btn btn--primary btn--large" href="https://github.com/CSCI591USCAiken/StrayGame"
+                    target="_blank" rel="noopener">
+                    Play on Site
+                </a>
+            </div>
+        </section>
 
         <!-- VIDEO -->
-
-        <!-- TUTORIAL -->
+        <section id="videosection" class="section-box">
+            <h2> GAME PLAY </h2>
+            <video width="640" height="360" controls>
+                <source src="video/straybtwn.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
 
         <!-- FEATURES -->
-
-        <!-- DOCUMENTS -->
+        <section id="featuressection" class="section-box">
+            <h2> FEATURES </h2>
+            <p> Stray Between features a variety of characters, the direct result of Vector Institute's experimentation.
+                These different characters appear as the player navigates the maze. </p>
+        </section>
 
         <!-- FEEDBACK -->
+        <section id="feedbacksection" class="section-box">
+            <h2> FEEDBACK </h2>
+            <p> Please feel free to share any thoughts, questions, or suggestions with us. </p>
 
+            <div id="feedback-container">
+                <form action="#" method="post">
+                    <p>
+                        <label for="name"> Name: </label>
+                        <input type="text" id="name" name="name" placeholder="Enter name here: " required>
+                    </p>
+                    <p>
+                        <label for="email"> Email (optional): </label>
+                        <input type="email" id="email" name="email" placeholder="Enter email here: ">
+                    </p>
 
+                    <p>
+                        <label for="message"> Message: </label>
+                        <textarea id="message" name="message" rows="5" placeholder="Enter feedback here: "
+                            required></textarea>
+                    </p>
 
+                    <button type="submit" class="btn btn--primary"> Submit </button>
+                </form>
+            </div>
+        </section>
 
-    </body>
+        <!-- DOCUMENTS -->
+        <section id="documentssection" class="section-box">
+            <h2> DOCUMENTS </h2>
+            <ul>
+                <li><a href="docs/projectproposal.pdf"> Project Proposal </a></li>
+                <li><a href="docs/finalppt.pdf"> Final Presentation </a></li>
+                <li><a href="docs/progressionppt.pdf"> Progression Presentation </a></li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p> &copy; 2024 Stray Between. All rights reserved. </p>
+    </footer>
+
+</body>
+
 </html>
