@@ -13,13 +13,13 @@ const QUAD_TOP_LEFT: Array[PackedScene] = [
 
 const QUAD_TOP_RIGHT: Array[PackedScene] = [
 	preload("res://11_5_f.tscn"),
-	preload("res://11_5_o.tscn"),
+	preload("res://11_5_steg.tscn"),
 	preload("res://11_5_c.tscn")
 ]
 
 const QUAD_BOTTOM_LEFT: Array[PackedScene] = [
 	preload("res://11_5_f.tscn"),
-	preload("res://11_5_o.tscn"),
+	preload("res://11_5_tri.tscn"),
 	preload("res://11_5_c.tscn")
 ]
 
