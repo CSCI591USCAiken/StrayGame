@@ -229,7 +229,7 @@ animations = [{
 
 [node name="11-5-steg" type="CharacterBody2D" unique_id=247483420]
 texture_filter = 1
-scale = Vector2(5, 5)
+scale = Vector2(4, 4)
 script = ExtResource("1_omcv1")
 
 [node name="CharacterBody2D" type="CollisionShape2D" parent="." unique_id=569839010]
