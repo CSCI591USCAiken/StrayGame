@@ -1,2 +1,10 @@
-res://main.tscn
+res://main.gd
+res://11_5_tri.gd
+res://11_5_tri.tscn
 res://11-5-frog.tscn
+res://11_5_c.tscn
+res://11_5_f.tscn
+res://11_5_o.tscn
+res://11_5_q.tscn
+res://11_5_steg.gd
+res://11_5_steg.tscn
