@@ -3802,8 +3802,6 @@ visibility_layer = 2
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=354251942]
 top_level = true
-light_mask = 2
-visibility_layer = 2
 position = Vector2(4, 623)
 scale = Vector2(0.9600003, 1.0399988)
 collision_layer = 2

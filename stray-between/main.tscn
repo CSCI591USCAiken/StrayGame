@@ -44,17 +44,16 @@ action_up = &"ui_accept"
 visibility_mode = 1
 
 [node name="EndScreen" type="CanvasLayer" parent="." unique_id=1577674777]
-follow_viewport_enabled = true
+visible = false
 follow_viewport_scale = 0.001
 
 [node name="Control" type="Control" parent="EndScreen" unique_id=439270189]
 propagate_maximum_size = true
 layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+offset_left = 335.0
+offset_top = 224.0
+offset_right = 335.0
+offset_bottom = 224.0
 size_flags_vertical = 4
 
 [node name="Panel" type="Panel" parent="EndScreen/Control" unique_id=2079036759]
@@ -67,16 +66,20 @@ offset_bottom = 40.0
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 23.0
-text = "Thank you for playing the Stray Between demo! Hopefully we'll have more for you soon!"
+text = "Thank you for playing
+ the Stray Between demo!
+Hopefully we'll have 
+more for you soon!"
 label_settings = SubResource("LabelSettings_xypg8")
+vertical_alignment = 1
 
 [node name="Button" type="Button" parent="EndScreen/Control/Panel" unique_id=82743415]
 texture_filter = 1
 layout_mode = 0
-offset_left = 923.0
-offset_top = 92.0
-offset_right = 1012.0
-offset_bottom = 123.0
+offset_left = 128.0
+offset_top = 282.0
+offset_right = 372.0
+offset_bottom = 355.0
 theme_override_font_sizes/font_size = 47
 text = "Quit game"
 
@@ -103,6 +106,7 @@ grow_horizontal = 0
 grow_vertical = 0
 scale = Vector2(0.1, 0.1)
 offset_transform_enabled = true
+focus_mode = 0
 action_mode = 0
 icon = ExtResource("5_lquwl")
 flat = true
