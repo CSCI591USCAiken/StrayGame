@@ -31,6 +31,7 @@ const QUAD_BOTTOM_RIGHT: Array[PackedScene] = [
 
 # 2. SINGLE CHARACTER FOR WARPED WORLD
 const WARPED_CHARACTER: PackedScene = preload("res://11_5_h.tscn")
+const WARPED_POOL: Array[PackedScene] = [WARPED_CHARACTER]
 
 # Drag your Marker2D nodes here in the Inspector
 @export var spawn_point: Marker2D 
@@ -74,7 +75,7 @@ func toggle_reality() -> void:
 		var saved_vel := current_player.velocity
 		
 		if is_warped:
-			spawn_character_from_pool([WARPED_CHARACTER], saved_pos, saved_vel, false)
+			spawn_character_from_pool(WARPED_POOL, saved_pos, saved_vel, false)
 		else:
 			spawn_character_from_pool(_get_pool_for_quadrant(current_quadrant), saved_pos, saved_vel, false)
 
@@ -142,7 +143,7 @@ func _switch_to_quadrant(quad_name: String) -> void:
 	var saved_pos := current_player.global_position
 	var saved_vel := current_player.velocity
 	
-	var pool_to_use: Array[PackedScene] = [WARPED_CHARACTER] if is_warped else _get_pool_for_quadrant(quad_name)
+	var pool_to_use: Array[PackedScene] = WARPED_POOL if is_warped else _get_pool_for_quadrant(quad_name)
 	spawn_character_from_pool(pool_to_use, saved_pos, saved_vel, false)
 	
 	var view_size := get_viewport_rect().size
@@ -168,14 +169,14 @@ func spawn_character_from_pool(pool: Array[PackedScene], target_pos: Vector2, ke
 	var chosen_scene: PackedScene = pool.pick_random()
 	var new_player := chosen_scene.instantiate() as CharacterBody2D
 	
+	# Set position BEFORE adding to tree so _process never sees (0, 0)
+	new_player.position = target_pos
+	new_player.velocity = keep_velocity
+	
 	if is_initial_spawn:
 		add_child(new_player)
-		new_player.global_position = target_pos
-		new_player.velocity = keep_velocity
 	else:
 		add_child.call_deferred(new_player)
-		new_player.set_deferred("global_position", target_pos)
-		new_player.set_deferred("velocity", keep_velocity)
 	
 	if current_player:
 		current_player.queue_free()
