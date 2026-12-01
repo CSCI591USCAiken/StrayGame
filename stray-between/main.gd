@@ -51,6 +51,7 @@ var current_player: CharacterBody2D = null
 var current_quadrant: String = ""
 var camera_tween: Tween
 var is_warped: bool = false
+var last_toggle_time: int = 0
 
 func _ready() -> void:
 	# 1. Start in realWorld and hide warpedWorld
@@ -69,11 +70,10 @@ func _ready() -> void:
 			stray_button.gui_input.connect(_on_stray_gui_input)
 
 func _on_stray_gui_input(event: InputEvent) -> void:
-	var is_tap := (event is InputEventScreenTouch and event.pressed)
-	var is_click := (event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT)
+	var is_tap: bool = (event is InputEventScreenTouch and event.pressed)
+	var is_click: bool = (event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT)
 	
 	if is_tap or is_click:
-		print("STRAY ACTIVATED VIA GUI_INPUT!")
 		toggle_reality()
 		stray_button.accept_event()
 
@@ -84,8 +84,15 @@ func _input(event: InputEvent) -> void:
 		get_viewport().set_input_as_handled()
 
 func toggle_reality() -> void:
+	# Prevent double-firing when a single tap sends both Touch + Emulated Mouse Click
+	var now := Time.get_ticks_msec()
+	if now - last_toggle_time < 250:
+		return
+	last_toggle_time = now
+
 	is_warped = !is_warped
 	_update_world_visibility()
+	print("WARPED STATE: ", is_warped)
 	
 	# Swap character immediately when toggling reality
 	if is_instance_valid(current_player):

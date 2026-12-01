@@ -75,26 +75,6 @@ visible = false
 
 [node name="uiLayer" type="CanvasLayer" parent="." unique_id=1731853788]
 
-[node name="Stray" type="Button" parent="uiLayer" unique_id=926126115]
-anchors_preset = -1
-anchor_left = 1.0
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -150.0
-offset_top = -83.0
-offset_right = 1310.0
-offset_bottom = 693.0
-grow_horizontal = 0
-grow_vertical = 0
-scale = Vector2(0.1, 0.1)
-offset_transform_enabled = true
-focus_mode = 0
-action_mode = 0
-icon = ExtResource("5_lquwl")
-flat = true
-text_direction = 3
-
 [node name="VirtualJoystick" type="VirtualJoystick" parent="uiLayer" unique_id=1992740071]
 anchors_preset = 15
 anchor_right = 1.0
@@ -109,5 +89,25 @@ mouse_default_cursor_shape = 3
 joystick_mode = 2
 action_up = &"ui_accept"
 visibility_mode = 1
+
+[node name="Stray" type="Button" parent="uiLayer" unique_id=926126115]
+anchors_preset = -1
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -174.0
+offset_top = -621.0
+offset_right = 1286.0
+offset_bottom = 155.0
+grow_horizontal = 0
+grow_vertical = 0
+scale = Vector2(0.1, 0.1)
+offset_transform_enabled = true
+focus_mode = 0
+action_mode = 0
+icon = ExtResource("5_lquwl")
+flat = true
+text_direction = 3
 
 [connection signal="pressed" from="uiLayer/Stray" to="." method="_on_stray_pressed"]

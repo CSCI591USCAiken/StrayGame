@@ -3797,6 +3797,7 @@ size = Vector2(31, 1305.1345)
 radius = 1.8707886
 
 [node name="warpedWorld" type="Node2D" unique_id=1521603872]
+visible = false
 light_mask = 2
 visibility_layer = 2
 
