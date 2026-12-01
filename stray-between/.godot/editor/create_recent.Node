@@ -1,0 +1,14 @@
+CanvasLayer
+VirtualJoystick
+CollisionShape2D
+Button
+Label
+Panel
+Control
+AnimatedSprite2D
+CharacterBody2D
+Camera2D
+StaticBody2D
+Marker2D
+Area2D
+TileMapLayer

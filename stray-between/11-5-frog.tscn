@@ -210,3 +210,4 @@ scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_xypg8")
 animation = &"run"
 autoplay = "idle"
+
