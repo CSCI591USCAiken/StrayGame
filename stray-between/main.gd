@@ -69,10 +69,11 @@ func _input(event: InputEvent) -> void:
 		get_viewport().set_input_as_handled()
 		return
 
-	# 2. Phone touch directly on the Stray button's area
+	# 2. Phone touch directly on the Stray button's area (scaled to CanvasLayer space)
 	if event is InputEventScreenTouch and event.pressed:
-		if is_instance_valid(stray_button) and stray_button.visible:
-			if stray_button.get_global_rect().has_point(event.position):
+		if is_instance_valid(stray_button) and stray_button.is_visible_in_tree():
+			var canvas_pos: Vector2 = stray_button.get_canvas_transform().affine_inverse() * event.position
+			if stray_button.get_global_rect().has_point(canvas_pos):
 				print("PHONE TOUCH DETECTED ON STRAY!")
 				toggle_reality()
 				get_viewport().set_input_as_handled()
