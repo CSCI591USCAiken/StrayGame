@@ -62,20 +62,26 @@ func _ready() -> void:
 	_apply_quadrant_instant(current_quadrant, start_pos)
 	end_screen.hide()
 
+	# 3. Connect Stray button directly so both touch and emulated mouse clicks work on web
+	if is_instance_valid(stray_button):
+		stray_button.mouse_filter = Control.MOUSE_FILTER_STOP
+		if not stray_button.gui_input.is_connected(_on_stray_gui_input):
+			stray_button.gui_input.connect(_on_stray_gui_input)
+
+func _on_stray_gui_input(event: InputEvent) -> void:
+	var is_tap := (event is InputEventScreenTouch and event.pressed)
+	var is_click := (event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT)
+	
+	if is_tap or is_click:
+		print("STRAY ACTIVATED VIA GUI_INPUT!")
+		toggle_reality()
+		stray_button.accept_event()
+
 func _input(event: InputEvent) -> void:
-	# 1. Laptop keyboard shortcut
+	# Laptop keyboard shortcut
 	if event.is_action_pressed("warp_reality"):
 		toggle_reality()
 		get_viewport().set_input_as_handled()
-		return
-
-	# 2. Phone touch directly on the Stray button's area
-	if event is InputEventScreenTouch and event.pressed:
-		if is_instance_valid(stray_button) and stray_button.visible:
-			if stray_button.get_global_rect().has_point(event.position):
-				print("PHONE TOUCH DETECTED ON STRAY!")
-				toggle_reality()
-				get_viewport().set_input_as_handled()
 
 func toggle_reality() -> void:
 	is_warped = !is_warped
