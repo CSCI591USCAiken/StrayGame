@@ -25,24 +25,6 @@ position = Vector2(554.484, 1012.4173)
 process_callback = 0
 script = ExtResource("2_ibca3")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=206483236]
-follow_viewport_enabled = true
-
-[node name="VirtualJoystick" type="VirtualJoystick" parent="CanvasLayer" unique_id=1992740071]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -16.0
-offset_top = 681.0
-offset_right = -16.0
-offset_bottom = 681.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_default_cursor_shape = 3
-joystick_mode = 2
-action_up = &"ui_accept"
-visibility_mode = 1
-
 [node name="EndScreen" type="CanvasLayer" parent="." unique_id=1577674777]
 visible = false
 follow_viewport_scale = 0.001
@@ -50,6 +32,7 @@ follow_viewport_scale = 0.001
 [node name="Control" type="Control" parent="EndScreen" unique_id=439270189]
 propagate_maximum_size = true
 layout_mode = 3
+anchors_preset = 0
 offset_left = 335.0
 offset_top = 224.0
 offset_right = 335.0
@@ -111,5 +94,20 @@ action_mode = 0
 icon = ExtResource("5_lquwl")
 flat = true
 text_direction = 3
+
+[node name="VirtualJoystick" type="VirtualJoystick" parent="uiLayer" unique_id=1992740071]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 7.0
+offset_top = 11.0
+offset_right = 7.0
+offset_bottom = 11.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 3
+joystick_mode = 2
+action_up = &"ui_accept"
+visibility_mode = 1
 
 [connection signal="pressed" from="uiLayer/Stray" to="." method="_on_stray_pressed"]
