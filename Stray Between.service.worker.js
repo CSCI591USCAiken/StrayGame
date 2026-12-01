@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796106952|1780196921';
+const CACHE_VERSION = '1796132267|65906664';
 /** @type {string} */
 const CACHE_PREFIX = 'Stray Between-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
@@ -17,7 +17,7 @@ const ENSURE_CROSSORIGIN_ISOLATION_HEADERS = true;
 const CACHED_FILES = ["Stray Between.html","Stray Between.js","Stray Between.offline.html","Stray Between.icon.png","Stray Between.apple-touch-icon.png","Stray Between.audio.worklet.js","Stray Between.audio.position.worklet.js"];
 // Files that we might not want the user to preload, and will only be cached on first load.
 /** @type {string[]} */
-const CACHEABLE_FILES = ["Stray Between.wasm","Stray Between.pck","Stray Between.side.wasm"];
+const CACHEABLE_FILES = ["Stray Between.wasm","Stray Between.pck"];
 const FULL_CACHE = CACHED_FILES.concat(CACHEABLE_FILES);
 
 self.addEventListener('install', (event) => {
