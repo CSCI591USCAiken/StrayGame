@@ -45,6 +45,7 @@ const WARPED_POOL: Array[PackedScene] = [WARPED_CHARACTER]
 @onready var warped_world: Node2D = $WorldContainer/warpedWorld
 @onready var camera: Camera2D = $Camera2D
 @onready var end_screen: CanvasLayer = $EndScreen
+@onready var stray_button: Control = $uiLayer/Stray
 
 var current_player: CharacterBody2D = null
 var current_quadrant: String = ""
@@ -61,9 +62,20 @@ func _ready() -> void:
 	_apply_quadrant_instant(current_quadrant, start_pos)
 	end_screen.hide()
 
-func _unhandled_input(event: InputEvent) -> void:
+func _input(event: InputEvent) -> void:
+	# 1. Laptop keyboard shortcut
 	if event.is_action_pressed("warp_reality"):
 		toggle_reality()
+		get_viewport().set_input_as_handled()
+		return
+
+	# 2. Phone touch directly on the Stray button's area
+	if event is InputEventScreenTouch and event.pressed:
+		if is_instance_valid(stray_button) and stray_button.visible:
+			if stray_button.get_global_rect().has_point(event.position):
+				print("PHONE TOUCH DETECTED ON STRAY!")
+				toggle_reality()
+				get_viewport().set_input_as_handled()
 
 func toggle_reality() -> void:
 	is_warped = !is_warped
@@ -193,4 +205,4 @@ func slide_camera_to(target_pos: Vector2) -> void:
 		.set_ease(Tween.EASE_OUT)
 
 func _on_stray_pressed() -> void:
-	toggle_reality()
+	pass
