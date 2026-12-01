@@ -33,7 +33,7 @@ const QUAD_BOTTOM_RIGHT: Array[PackedScene] = [
 const WARPED_CHARACTER: PackedScene = preload("res://11_5_h.tscn")
 const WARPED_POOL: Array[PackedScene] = [WARPED_CHARACTER]
 
-# Drag your Marker2D nodes here in the Inspector
+# Drag your Marker2D nodes here in the Inspector (optional)
 @export var spawn_point: Marker2D 
 @export var center_top_left: Marker2D
 @export var center_top_right: Marker2D
@@ -147,20 +147,25 @@ func _get_pool_for_quadrant(quad_name: String) -> Array[PackedScene]:
 		"bottom_right": return QUAD_BOTTOM_RIGHT
 	return QUAD_TOP_LEFT
 
-# Used at startup so the camera snaps immediately without sliding
-func _apply_quadrant_instant(quad_name: String, start_pos: Vector2) -> void:
-	var view_size := get_viewport_rect().size
-	spawn_character_from_pool(_get_pool_for_quadrant(quad_name), start_pos, Vector2.ZERO, true)
-	
+# Helper to calculate exact quadrant center regardless of browser window size
+func _get_quadrant_camera_center(quad_name: String) -> Vector2:
+	var half_w := split_x * 0.5
+	var half_h := split_y * 0.5
 	match quad_name:
 		"top_left":
-			camera.global_position = center_top_left.global_position if center_top_left else Vector2(split_x - view_size.x * 0.5, split_y - view_size.y * 0.5)
+			return center_top_left.global_position if center_top_left else Vector2(half_w, half_h)
 		"top_right":
-			camera.global_position = center_top_right.global_position if center_top_right else Vector2(split_x + view_size.x * 0.5, split_y - view_size.y * 0.5)
+			return center_top_right.global_position if center_top_right else Vector2(split_x + half_w, half_h)
 		"bottom_left":
-			camera.global_position = center_bottom_left.global_position if center_bottom_left else Vector2(split_x - view_size.x * 0.5, split_y + view_size.y * 0.5)
+			return center_bottom_left.global_position if center_bottom_left else Vector2(half_w, split_y + half_h)
 		"bottom_right":
-			camera.global_position = center_bottom_right.global_position if center_bottom_right else Vector2(split_x + view_size.x * 0.5, split_y + view_size.y * 0.5)
+			return center_bottom_right.global_position if center_bottom_right else Vector2(split_x + half_w, split_y + half_h)
+	return Vector2(half_w, half_h)
+
+# Used at startup so the camera snaps immediately without sliding
+func _apply_quadrant_instant(quad_name: String, start_pos: Vector2) -> void:
+	spawn_character_from_pool(_get_pool_for_quadrant(quad_name), start_pos, Vector2.ZERO, true)
+	camera.global_position = _get_quadrant_camera_center(quad_name)
 
 # Used during gameplay when crossing off-screen into another quadrant
 func _switch_to_quadrant(quad_name: String) -> void:
@@ -171,19 +176,7 @@ func _switch_to_quadrant(quad_name: String) -> void:
 	var pool_to_use: Array[PackedScene] = WARPED_POOL if is_warped else _get_pool_for_quadrant(quad_name)
 	spawn_character_from_pool(pool_to_use, saved_pos, saved_vel, false)
 	
-	var view_size := get_viewport_rect().size
-	var target_cam_pos := camera.global_position
-	
-	match quad_name:
-		"top_left":
-			target_cam_pos = center_top_left.global_position if center_top_left else Vector2(split_x - view_size.x * 0.5, split_y - view_size.y * 0.5)
-		"top_right":
-			target_cam_pos = center_top_right.global_position if center_top_right else Vector2(split_x + view_size.x * 0.5, split_y - view_size.y * 0.5)
-		"bottom_left":
-			target_cam_pos = center_bottom_left.global_position if center_bottom_left else Vector2(split_x - view_size.x * 0.5, split_y + view_size.y * 0.5)
-		"bottom_right":
-			target_cam_pos = center_bottom_right.global_position if center_bottom_right else Vector2(split_x + view_size.x * 0.5, split_y + view_size.y * 0.5)
-			
+	var target_cam_pos := _get_quadrant_camera_center(quad_name)
 	print("Sliding camera to: ", target_cam_pos)
 	slide_camera_to(target_cam_pos)
 
