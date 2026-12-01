@@ -1,0 +1,107 @@
+/*  Style sheet for Stray Between website */
+
+/* Global Variables */
+:root {
+    --primary-color: rgba(2, 97, 39, 0.5);
+    --text-color: #ffffff;
+    --border-color: #d1d5db;
+    --background-color: #002B18;
+}
+
+/* Navigation Styling */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 25px;
+    gap: 35px;
+    background-color: var(--primary-color);
+}
+
+nav a {
+    text-decoration: none;
+    color: inherit;
+    font-size: 1.25rem;
+}
+#navstray {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.logo, #navstray {
+    height: 50px;
+    width: auto;
+    align-items: flex-start;
+}
+
+/* Body Styling */
+
+* {
+    box-sizing: border-box;
+}
+
+.section-box {
+    background-color: var(--primary-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+body {
+    /* Center all section elements */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 100px;
+    background-color: var(--background-color);
+
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 50%;
+    padding: 0.65rem 0.85rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background-color: #f8fafc;
+    color: #0f172a;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+button[type="submit"] {
+    padding: 0.75rem 1.25rem;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+main {
+    flex: 1;
+}
+
+ul {
+  list-style-position: inside;
+  padding-left: 0;
+}
+
+/* Footer Styling */
+footer {
+    position: fixed;
+    bottom: 0;
+    text-align: center;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 25px;
+    gap: 40px;
+}
