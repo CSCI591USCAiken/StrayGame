@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://j1hkp2686i8d" path="res://stegosaurus/PNG/Stego_Run.png" id="4_13kxv"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xypg8"]
+size = Vector2(20, 13.5)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_276dn"]
 atlas = ExtResource("1_4grqw")
@@ -233,6 +234,7 @@ scale = Vector2(4, 4)
 script = ExtResource("1_omcv1")
 
 [node name="CharacterBody2D" type="CollisionShape2D" parent="." unique_id=569839010]
+position = Vector2(0, 3.25)
 shape = SubResource("RectangleShape2D_xypg8")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=756982969]
