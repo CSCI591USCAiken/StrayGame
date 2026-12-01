@@ -1,221 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
-		<title>Stray Between (Testing)</title>
-		<style>
-html, body, #canvas {
-	margin: 0;
-	padding: 0;
-	border: 0;
-}
 
-body {
-	color: white;
-	background-color: black;
-	overflow: hidden;
-	touch-action: none;
-}
+<!-- HEAD -->
 
-#canvas {
-	display: block;
-}
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Stray Between - A game about a lab escapee navigating a maze">
+    <title> STRAY BETWEEN </title>
+    <link rel="stylesheet" href="styles.css">
+</head>
 
-#canvas:focus {
-	outline: none;
-}
+<!-- HEADER -->
+<header>
+    <nav>
+        <strong id="navstray"> STRAY BETWEEN </strong>
+        <img src="media/animatedFox.gif" class="logo" alt="fox">
+        <a href="#aboutsection "> ABOUT </a>
+        <a href="#playsection"> PLAY </a>
+        <a href="#videosection"> GAMEPLAY </a>
+        <a href="#featuressection"> FEATURES </a>
+        <a href="#feedbacksection"> FEEDBACK </a>
+        <a href="#documentssection"> DOCUMENTS </a>
 
-#status, #status-splash, #status-progress {
-	position: absolute;
-	left: 0;
-	right: 0;
-}
+    </nav>
+</header>
 
-#status, #status-splash {
-	top: 0;
-	bottom: 0;
-}
+<!-- BODY -->
 
-#status {
-	background-color: #242424;
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: center;
-	visibility: hidden;
-}
+<body>
+    <main class="main-content">
 
-#status-splash {
-	max-height: 100%;
-	max-width: 100%;
-	margin: auto;
-}
+        <!-- STRAY BETWEEN IMAGE-->
+        <section id="straybetweenimage">
+            <img src="media/straybtwn.jpg" alt="Stray Between" style="width: 100%; height: auto;">
+        </section>
 
-#status-splash.show-image--false {
-	display: none;
-}
+        <!-- ABOUT -->
+        <section id="aboutsection" class="section-box">
+            <h2> ABOUT </h2>
+            <p> Stray Between is a 2D puzzle game following an escaped lab subject refered to as "Subject 11-5".
+                Subject 11-5 was a young pup taken from the woods by Vector Institute. Vector Institute is a privately
+                funded research facility involved in manipulating the process of shifting through realities.
+                During an incident at the faclity, Subject 11-5 is presented with a opportunity to escape and takes
+                it. This maze game follows Subject 11-5 as it navigates the maze in hopes of
+                achieving freedom.
+            </p>
+        </section>
 
-#status-splash.fullsize--true {
-	height: 100%;
-	width: 100%;
-	object-fit: contain;
-}
+        <!-- PLAY -->
+        <section id="playsection" class="section-box">
+            <h2> PLAY </h2>
+            <p> Play Stray Between and help Subject 11-5 escape the maze. </p>
 
-#status-splash.use-filter--false {
-	image-rendering: pixelated;
-}
+            <!-- Game container -->
+            <div id="game-container">
+                <!-- Game will be embedded here -->
+                <a class="btn" href="https://csci591uscaiken.github.io/StrayGame/Stray%20Between.html" target="_blank" rel="noopener">
+                    Play on Site
+                </a>
+            </div>
+        </section>
 
-#status-progress, #status-notice {
-	display: none;
-}
+        <!-- VIDEO -->
+        <section id="videosection" class="section-box">
+            <h2> GAME PLAY </h2>
+            <video width="640" height="360" controls>
+                <source src="media/gameplay.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
 
-#status-progress {
-	bottom: 10%;
-	width: 50%;
-	margin: 0 auto;
-}
+        <!-- FEATURES -->
+        <section id="featuressection" class="section-box">
+            <h2> FEATURES </h2>
+            <p> Stray Between features a variety of characters, the direct result of Vector Institute's experimentation.
+                These different characters appear as the player navigates the maze. </p>
+        </section>
 
-#status-notice {
-	background-color: #5b3943;
-	border-radius: 0.5rem;
-	border: 1px solid #9b3943;
-	color: #e0e0e0;
-	font-family: 'Noto Sans', 'Droid Sans', Arial, sans-serif;
-	line-height: 1.3;
-	margin: 0 2rem;
-	overflow: hidden;
-	padding: 1rem;
-	text-align: center;
-	z-index: 1;
-}
-		</style>
-		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
-<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
-<link rel="manifest" href="index.manifest.json">
+        <!-- FEEDBACK -->
+        <section id="feedbacksection" class="section-box">
+            <h2> FEEDBACK </h2>
+            <p> Please feel free to share any thoughts, questions, or suggestions with us. </p>
 
-	</head>
-	<body>
-		<canvas id="canvas">
-			Your browser does not support the canvas tag.
-		</canvas>
+            <div id="feedback-container">
+                <form action="#" method="post">
+                    <p>
+                        <label for="name"> Name: </label>
+                        <input type="text" id="name" name="name" placeholder="Enter name here: " required>
+                    </p>
+                    <p>
+                        <label for="email"> Email (optional): </label>
+                        <input type="email" id="email" name="email" placeholder="Enter email here: ">
+                    </p>
 
-		<noscript>
-			Your browser does not support JavaScript.
-		</noscript>
+                    <p>
+                        <label for="message"> Message: </label>
+                        <textarea id="message" name="message" rows="5" placeholder="Enter feedback here: "
+                            required></textarea>
+                    </p>
 
-		<div id="status">
-			<img id="status-splash" class="show-image--true fullsize--true use-filter--true" src="index.png" alt="">
-			<progress id="status-progress"></progress>
-			<div id="status-notice"></div>
-		</div>
+                    <button type="submit" class="btnsubmit"> Submit </button>
+                </form>
+            </div>
+        </section>
 
-		<script src="index.js"></script>
-		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":5314100,"index.wasm":37902138},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
-const GODOT_THREADS_ENABLED = false;
-const engine = new Engine(GODOT_CONFIG);
+        <!-- DOCUMENTS -->
+        <section id="documentssection" class="section-box">
+            <h2> DOCUMENTS </h2>
+            <ul>
+                <li><a href="docs/projectproposal.docx" target="_blank" rel="noopener"> Project Proposal </a></li>
+                <li><a href="docs/progressionppt.pdf" target="_blank" rel="noopener"> Progression Presentation </a></li>
+                <li><a href="docs/finalppt.pdf" target="_blank" rel="noopener"> Final Presentation </a></li>
+            </ul>
+        </section>
+    </main>
 
-(function () {
-	const statusOverlay = document.getElementById('status');
-	const statusProgress = document.getElementById('status-progress');
-	const statusNotice = document.getElementById('status-notice');
+    <!-- FOOTER -->
+    <footer>
+        <p> &copy; 2026 Stray Between. All rights reserved. </p>
+    </footer>
 
-	let initializing = true;
-	let statusMode = '';
+</body>
 
-	function setStatusMode(mode) {
-		if (statusMode === mode || !initializing) {
-			return;
-		}
-		if (mode === 'hidden') {
-			statusOverlay.remove();
-			initializing = false;
-			return;
-		}
-		statusOverlay.style.visibility = 'visible';
-		statusProgress.style.display = mode === 'progress' ? 'block' : 'none';
-		statusNotice.style.display = mode === 'notice' ? 'block' : 'none';
-		statusMode = mode;
-	}
-
-	function setStatusNotice(text) {
-		while (statusNotice.lastChild) {
-			statusNotice.removeChild(statusNotice.lastChild);
-		}
-		const lines = text.split('\n');
-		lines.forEach((line) => {
-			statusNotice.appendChild(document.createTextNode(line));
-			statusNotice.appendChild(document.createElement('br'));
-		});
-	}
-
-	function displayFailureNotice(err) {
-		console.error(err);
-		if (err instanceof Error) {
-			setStatusNotice(err.message);
-		} else if (typeof err === 'string') {
-			setStatusNotice(err);
-		} else {
-			setStatusNotice('An unknown error occurred.');
-		}
-		setStatusMode('notice');
-		initializing = false;
-	}
-
-	const missing = Engine.getMissingFeatures({
-		threads: GODOT_THREADS_ENABLED,
-	});
-
-	if (missing.length !== 0) {
-		if (GODOT_CONFIG['serviceWorker'] && GODOT_CONFIG['ensureCrossOriginIsolationHeaders'] && 'serviceWorker' in navigator) {
-			let serviceWorkerRegistrationPromise;
-			try {
-				serviceWorkerRegistrationPromise = navigator.serviceWorker.getRegistration();
-			} catch (err) {
-				serviceWorkerRegistrationPromise = Promise.reject(new Error('Service worker registration failed.'));
-			}
-			// There's a chance that installing the service worker would fix the issue
-			Promise.race([
-				serviceWorkerRegistrationPromise.then((registration) => {
-					if (registration != null) {
-						return Promise.reject(new Error('Service worker already exists.'));
-					}
-					return registration;
-				}).then(() => engine.installServiceWorker()),
-				// For some reason, `getRegistration()` can stall
-				new Promise((resolve) => {
-					setTimeout(() => resolve(), 2000);
-				}),
-			]).then(() => {
-				// Reload if there was no error.
-				window.location.reload();
-			}).catch((err) => {
-				console.error('Error while registering service worker:', err);
-			});
-		} else {
-			// Display the message as usual
-			const missingMsg = 'Error\nThe following features required to run Godot projects on the Web are missing:\n';
-			displayFailureNotice(missingMsg + missing.join('\n'));
-		}
-	} else {
-		setStatusMode('progress');
-		engine.startGame({
-			'onProgress': function (current, total) {
-				if (current > 0 && total > 0) {
-					statusProgress.value = current;
-					statusProgress.max = total;
-				} else {
-					statusProgress.removeAttribute('value');
-					statusProgress.removeAttribute('max');
-				}
-			},
-		}).then(() => {
-			setStatusMode('hidden');
-		}, displayFailureNotice);
-	}
-}());
-		</script>
-	</body>
 </html>
-
