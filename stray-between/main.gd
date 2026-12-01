@@ -4,7 +4,7 @@ extends Node2D # Attached to the root node of your main scene
 @export var split_x: float = 1152.0
 @export var split_y: float = 648.0
 
-# 1. QUADRANT CHARACTER ARRAYS
+# 1. QUADRANT CHARACTER ARRAYS (Real World)
 const QUAD_TOP_LEFT: Array[PackedScene] = [
 	preload("res://11-5-frog.tscn"),
 	preload("res://11_5_o.tscn"),
@@ -29,6 +29,9 @@ const QUAD_BOTTOM_RIGHT: Array[PackedScene] = [
 	preload("res://11_5_q.tscn")
 ]
 
+# 2. SINGLE CHARACTER FOR WARPED WORLD
+const WARPED_CHARACTER: PackedScene = preload("res://11_5_h.tscn")
+
 # Drag your Marker2D nodes here in the Inspector
 @export var spawn_point: Marker2D 
 @export var center_top_left: Marker2D
@@ -36,22 +39,53 @@ const QUAD_BOTTOM_RIGHT: Array[PackedScene] = [
 @export var center_bottom_left: Marker2D
 @export var center_bottom_right: Marker2D
 
+@onready var world_container: Node2D = $WorldContainer
+@onready var real_world: Node2D = $WorldContainer/realWorld
+@onready var warped_world: Node2D = $WorldContainer/warpedWorld
 @onready var camera: Camera2D = $Camera2D
 @onready var end_screen: CanvasLayer = $EndScreen
 
 var current_player: CharacterBody2D = null
 var current_quadrant: String = ""
 var camera_tween: Tween
+var is_warped: bool = false
 
 func _ready() -> void:
-	var start_pos := spawn_point.global_position if spawn_point else Vector2.ZERO
+	# 1. Start in realWorld and hide warpedWorld
+	_update_world_visibility()
 	
-	# Automatically figure out which quadrant spawn_point starts in
+	# 2. Spawn character and set camera
+	var start_pos := spawn_point.global_position if spawn_point else Vector2.ZERO
 	current_quadrant = _get_quadrant_at(start_pos)
 	_apply_quadrant_instant(current_quadrant, start_pos)
 	end_screen.hide()
 
-func _on_end_trigger_body_entered(body: Node2D):
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("warp_reality"):
+		toggle_reality()
+
+func toggle_reality() -> void:
+	is_warped = !is_warped
+	_update_world_visibility()
+	
+	# Swap character immediately when toggling reality
+	if is_instance_valid(current_player):
+		var saved_pos := current_player.global_position
+		var saved_vel := current_player.velocity
+		
+		if is_warped:
+			spawn_character_from_pool([WARPED_CHARACTER], saved_pos, saved_vel, false)
+		else:
+			spawn_character_from_pool(_get_pool_for_quadrant(current_quadrant), saved_pos, saved_vel, false)
+
+func _update_world_visibility() -> void:
+	real_world.visible = !is_warped
+	warped_world.visible = is_warped
+	
+	real_world.process_mode = Node.PROCESS_MODE_DISABLED if is_warped else Node.PROCESS_MODE_INHERIT
+	warped_world.process_mode = Node.PROCESS_MODE_INHERIT if is_warped else Node.PROCESS_MODE_DISABLED
+
+func _on_end_trigger_body_entered(body: Node2D) -> void:
 	if body == current_player:
 		end_screen.show()
 
@@ -79,21 +113,27 @@ func _get_quadrant_at(pos: Vector2) -> String:
 	else:
 		return "bottom_right"
 
+func _get_pool_for_quadrant(quad_name: String) -> Array[PackedScene]:
+	match quad_name:
+		"top_left": return QUAD_TOP_LEFT
+		"top_right": return QUAD_TOP_RIGHT
+		"bottom_left": return QUAD_BOTTOM_LEFT
+		"bottom_right": return QUAD_BOTTOM_RIGHT
+	return QUAD_TOP_LEFT
+
 # Used at startup so the camera snaps immediately without sliding
 func _apply_quadrant_instant(quad_name: String, start_pos: Vector2) -> void:
 	var view_size := get_viewport_rect().size
+	spawn_character_from_pool(_get_pool_for_quadrant(quad_name), start_pos, Vector2.ZERO, true)
+	
 	match quad_name:
 		"top_left":
-			spawn_character_from_pool(QUAD_TOP_LEFT, start_pos, Vector2.ZERO, true)
 			camera.global_position = center_top_left.global_position if center_top_left else Vector2(split_x - view_size.x * 0.5, split_y - view_size.y * 0.5)
 		"top_right":
-			spawn_character_from_pool(QUAD_TOP_RIGHT, start_pos, Vector2.ZERO, true)
 			camera.global_position = center_top_right.global_position if center_top_right else Vector2(split_x + view_size.x * 0.5, split_y - view_size.y * 0.5)
 		"bottom_left":
-			spawn_character_from_pool(QUAD_BOTTOM_LEFT, start_pos, Vector2.ZERO, true)
 			camera.global_position = center_bottom_left.global_position if center_bottom_left else Vector2(split_x - view_size.x * 0.5, split_y + view_size.y * 0.5)
 		"bottom_right":
-			spawn_character_from_pool(QUAD_BOTTOM_RIGHT, start_pos, Vector2.ZERO, true)
 			camera.global_position = center_bottom_right.global_position if center_bottom_right else Vector2(split_x + view_size.x * 0.5, split_y + view_size.y * 0.5)
 
 # Used during gameplay when crossing off-screen into another quadrant
@@ -102,21 +142,20 @@ func _switch_to_quadrant(quad_name: String) -> void:
 	var saved_pos := current_player.global_position
 	var saved_vel := current_player.velocity
 	
+	var pool_to_use: Array[PackedScene] = [WARPED_CHARACTER] if is_warped else _get_pool_for_quadrant(quad_name)
+	spawn_character_from_pool(pool_to_use, saved_pos, saved_vel, false)
+	
 	var view_size := get_viewport_rect().size
 	var target_cam_pos := camera.global_position
 	
 	match quad_name:
 		"top_left":
-			spawn_character_from_pool(QUAD_TOP_LEFT, saved_pos, saved_vel, false)
 			target_cam_pos = center_top_left.global_position if center_top_left else Vector2(split_x - view_size.x * 0.5, split_y - view_size.y * 0.5)
 		"top_right":
-			spawn_character_from_pool(QUAD_TOP_RIGHT, saved_pos, saved_vel, false)
 			target_cam_pos = center_top_right.global_position if center_top_right else Vector2(split_x + view_size.x * 0.5, split_y - view_size.y * 0.5)
 		"bottom_left":
-			spawn_character_from_pool(QUAD_BOTTOM_LEFT, saved_pos, saved_vel, false)
 			target_cam_pos = center_bottom_left.global_position if center_bottom_left else Vector2(split_x - view_size.x * 0.5, split_y + view_size.y * 0.5)
 		"bottom_right":
-			spawn_character_from_pool(QUAD_BOTTOM_RIGHT, saved_pos, saved_vel, false)
 			target_cam_pos = center_bottom_right.global_position if center_bottom_right else Vector2(split_x + view_size.x * 0.5, split_y + view_size.y * 0.5)
 			
 	print("Sliding camera to: ", target_cam_pos)
@@ -151,3 +190,6 @@ func slide_camera_to(target_pos: Vector2) -> void:
 	camera_tween.tween_property(camera, "global_position", target_pos, 0.45)\
 		.set_trans(Tween.TRANS_CUBIC)\
 		.set_ease(Tween.EASE_OUT)
+
+func _on_stray_pressed() -> void:
+	toggle_reality()

@@ -252,5 +252,5 @@ shape = SubResource("RectangleShape2D_2wx1o")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1962153089]
 sprite_frames = SubResource("SpriteFrames_xypg8")
-animation = &"idlRest"
+animation = &"idle"
 autoplay = "idle"

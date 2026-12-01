@@ -34,6 +34,10 @@ jump={
 "deadzone": 0.2,
 "events": []
 }
+warp_reality={
+"deadzone": 0.2,
+"events": []
+}
 
 [input_devices]
 
@@ -47,3 +51,4 @@ pointing/emulate_touch_from_mouse=true
 
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true
