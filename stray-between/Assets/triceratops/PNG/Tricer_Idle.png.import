@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://weopbd0n3xfa"
-path="res://.godot/imported/Tricer_Idle.png-e5aeea4c30476b8839acb5926c92c53e.ctex"
+path="res://.godot/imported/Tricer_Idle.png-a7e3685a09e3f505862e9b4c4960ea24.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://triceratops/PNG/Tricer_Idle.png"
-dest_files=["res://.godot/imported/Tricer_Idle.png-e5aeea4c30476b8839acb5926c92c53e.ctex"]
+source_file="res://Assets/triceratops/PNG/Tricer_Idle.png"
+dest_files=["res://.godot/imported/Tricer_Idle.png-a7e3685a09e3f505862e9b4c4960ea24.ctex"]
 
 [params]
 

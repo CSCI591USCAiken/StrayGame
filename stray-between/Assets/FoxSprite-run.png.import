@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ciem6xj3mirha"
-path="res://.godot/imported/FoxSprite.png-591685b32856eee3d009b0a70e1da7de.ctex"
+uid="uid://bdyvqqtp1pw1j"
+path="res://.godot/imported/FoxSprite-run.png-6733075140dcc62a8881294120e76b74.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://FoxSprite.png"
-dest_files=["res://.godot/imported/FoxSprite.png-591685b32856eee3d009b0a70e1da7de.ctex"]
+source_file="res://Assets/FoxSprite-run.png"
+dest_files=["res://.godot/imported/FoxSprite-run.png-6733075140dcc62a8881294120e76b74.ctex"]
 
 [params]
 

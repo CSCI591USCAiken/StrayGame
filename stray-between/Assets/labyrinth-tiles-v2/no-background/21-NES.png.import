@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b5yrf0fydhlp4"
-path="res://.godot/imported/21-NES.png-eeb6b03952a0c98da4fe82ed4d7cc355.ctex"
+path="res://.godot/imported/21-NES.png-d1ed3cd2dc02600baa50334cdb10fe1e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://labyrinth-tiles-v2/no-background/21-NES.png"
-dest_files=["res://.godot/imported/21-NES.png-eeb6b03952a0c98da4fe82ed4d7cc355.ctex"]
+source_file="res://Assets/labyrinth-tiles-v2/no-background/21-NES.png"
+dest_files=["res://.godot/imported/21-NES.png-d1ed3cd2dc02600baa50334cdb10fe1e.ctex"]
 
 [params]
 

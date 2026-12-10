@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dh75w3qp3gieo"
-path="res://.godot/imported/Human_Sprites_Yay1.png-29ecbe5ff840487c27439f26744be1c3.ctex"
+uid="uid://ciem6xj3mirha"
+path="res://.godot/imported/FoxSprite.png-68b3e279980aae4ff6ac2e3d746233a0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Human_Sprites_Yay1.png"
-dest_files=["res://.godot/imported/Human_Sprites_Yay1.png-29ecbe5ff840487c27439f26744be1c3.ctex"]
+source_file="res://Assets/FoxSprite.png"
+dest_files=["res://.godot/imported/FoxSprite.png-68b3e279980aae4ff6ac2e3d746233a0.ctex"]
 
 [params]
 

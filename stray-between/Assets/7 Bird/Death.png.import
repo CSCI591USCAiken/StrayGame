@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c6au37f6n57u6"
-path="res://.godot/imported/Death.png-78ad65277d3a8bfc06eb5826d4535cd8.ctex"
+path="res://.godot/imported/Death.png-932231ec4acf9694a2ecd282d3e913a2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://7 Bird/Death.png"
-dest_files=["res://.godot/imported/Death.png-78ad65277d3a8bfc06eb5826d4535cd8.ctex"]
+source_file="res://Assets/7 Bird/Death.png"
+dest_files=["res://.godot/imported/Death.png-932231ec4acf9694a2ecd282d3e913a2.ctex"]
 
 [params]
 

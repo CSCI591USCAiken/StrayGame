@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dkw0q6b00plg8"
-path="res://.godot/imported/FoxSprite-crawl.png-687737fe79fb3a100e8c00b925d526e6.ctex"
+path="res://.godot/imported/FoxSprite-crawl.png-15c1591c3e0f4b26126afb4ccce7db84.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://FoxSprite-crawl.png"
-dest_files=["res://.godot/imported/FoxSprite-crawl.png-687737fe79fb3a100e8c00b925d526e6.ctex"]
+source_file="res://Assets/FoxSprite-crawl.png"
+dest_files=["res://.godot/imported/FoxSprite-crawl.png-15c1591c3e0f4b26126afb4ccce7db84.ctex"]
 
 [params]
 

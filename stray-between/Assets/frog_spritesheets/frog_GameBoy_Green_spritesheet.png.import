@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://4appx621it"
-path="res://.godot/imported/frog_GameBoy_Green_spritesheet.png-47b4e2b3d17966aef291f5ccebf6016c.ctex"
+path="res://.godot/imported/frog_GameBoy_Green_spritesheet.png-4da04a0965f701b33a39f46883ef0308.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://frog_spritesheets/frog_GameBoy_Green_spritesheet.png"
-dest_files=["res://.godot/imported/frog_GameBoy_Green_spritesheet.png-47b4e2b3d17966aef291f5ccebf6016c.ctex"]
+source_file="res://Assets/frog_spritesheets/frog_GameBoy_Green_spritesheet.png"
+dest_files=["res://.godot/imported/frog_GameBoy_Green_spritesheet.png-4da04a0965f701b33a39f46883ef0308.ctex"]
 
 [params]
 

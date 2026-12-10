@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://inbycqahbvp"
-path="res://.godot/imported/Walk.png-dd1302bcdeb1f8b1019fdeb75b03753a.ctex"
+path="res://.godot/imported/Walk.png-0ac4c9b81832e58cd2943b04dfe571b8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://3 Cat/Walk.png"
-dest_files=["res://.godot/imported/Walk.png-dd1302bcdeb1f8b1019fdeb75b03753a.ctex"]
+source_file="res://Assets/3 Cat/Walk.png"
+dest_files=["res://.godot/imported/Walk.png-0ac4c9b81832e58cd2943b04dfe571b8.ctex"]
 
 [params]
 

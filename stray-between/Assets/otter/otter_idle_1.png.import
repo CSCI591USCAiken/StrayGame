@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://btldd8mesjnh1"
-path="res://.godot/imported/otter_idle_1.png-7e47a4b1603bb59084ce2da5b6367e55.ctex"
+path="res://.godot/imported/otter_idle_1.png-806eb1837a1425e357864ac7b84c77f4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://otter/otter_idle_1.png"
-dest_files=["res://.godot/imported/otter_idle_1.png-7e47a4b1603bb59084ce2da5b6367e55.ctex"]
+source_file="res://Assets/otter/otter_idle_1.png"
+dest_files=["res://.godot/imported/otter_idle_1.png-806eb1837a1425e357864ac7b84c77f4.ctex"]
 
 [params]
 

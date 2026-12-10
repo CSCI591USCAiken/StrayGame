@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b3lmxw0ufo4hf"
-path="res://.godot/imported/Hurt.png-74408c09922bf1d7589cf5a692e22590.ctex"
+path="res://.godot/imported/Hurt.png-7f5be3a3658977fd7414b364a5449557.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://6 Rat 2/Hurt.png"
-dest_files=["res://.godot/imported/Hurt.png-74408c09922bf1d7589cf5a692e22590.ctex"]
+source_file="res://Assets/6 Rat 2/Hurt.png"
+dest_files=["res://.godot/imported/Hurt.png-7f5be3a3658977fd7414b364a5449557.ctex"]
 
 [params]
 

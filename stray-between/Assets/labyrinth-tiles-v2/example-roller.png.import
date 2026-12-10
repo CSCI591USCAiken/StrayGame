@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b0lw0iwfk8rly"
-path="res://.godot/imported/example-roller.png-efb31bb3ef5e5dee5628eaac74e3e468.ctex"
+path="res://.godot/imported/example-roller.png-81b05253c72e9014d59585bbe41def20.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://labyrinth-tiles-v2/example-roller.png"
-dest_files=["res://.godot/imported/example-roller.png-efb31bb3ef5e5dee5628eaac74e3e468.ctex"]
+source_file="res://Assets/labyrinth-tiles-v2/example-roller.png"
+dest_files=["res://.godot/imported/example-roller.png-81b05253c72e9014d59585bbe41def20.ctex"]
 
 [params]
 

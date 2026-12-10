@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://in8ck2witi4s"
-path="res://.godot/imported/FoxSprite-jump.png-4202bc015583062c0088202918beabc8.ctex"
+path="res://.godot/imported/FoxSprite-jump.png-4db50ac7c8395ec63c13c8393e3cf724.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://FoxSprite-jump.png"
-dest_files=["res://.godot/imported/FoxSprite-jump.png-4202bc015583062c0088202918beabc8.ctex"]
+source_file="res://Assets/FoxSprite-jump.png"
+dest_files=["res://.godot/imported/FoxSprite-jump.png-4db50ac7c8395ec63c13c8393e3cf724.ctex"]
 
 [params]
 

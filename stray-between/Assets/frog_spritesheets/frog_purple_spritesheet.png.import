@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cqhg1c787nps4"
-path="res://.godot/imported/frog_purple_spritesheet.png-efd121df3b2883ceb315b7c009919c7c.ctex"
+path="res://.godot/imported/frog_purple_spritesheet.png-8f0001843838c2a17c567570cbebbcb5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://frog_spritesheets/frog_purple_spritesheet.png"
-dest_files=["res://.godot/imported/frog_purple_spritesheet.png-efd121df3b2883ceb315b7c009919c7c.ctex"]
+source_file="res://Assets/frog_spritesheets/frog_purple_spritesheet.png"
+dest_files=["res://.godot/imported/frog_purple_spritesheet.png-8f0001843838c2a17c567570cbebbcb5.ctex"]
 
 [params]
 

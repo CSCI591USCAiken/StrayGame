@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b4qx2btjo7nkc"
-path="res://.godot/imported/0018.png-5fee3caa758f7f0f6b11db13cfbd30c6.ctex"
+path="res://.godot/imported/0018.png-b5c24d96fb7be90620f1b48bc5928b78.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://walksniff/0018.png"
-dest_files=["res://.godot/imported/0018.png-5fee3caa758f7f0f6b11db13cfbd30c6.ctex"]
+source_file="res://Assets/walksniff/0018.png"
+dest_files=["res://.godot/imported/0018.png-b5c24d96fb7be90620f1b48bc5928b78.ctex"]
 
 [params]
 

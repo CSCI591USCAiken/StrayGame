@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cnybj3h6yv43c"
-path="res://.godot/imported/otter_jump_4.png-3e5f6ffcde554800a482e013884cb298.ctex"
+path="res://.godot/imported/otter_jump_4.png-918246cfa6c10517e16d6b2b70c2119e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://otter/otter_jump_4.png"
-dest_files=["res://.godot/imported/otter_jump_4.png-3e5f6ffcde554800a482e013884cb298.ctex"]
+source_file="res://Assets/otter/otter_jump_4.png"
+dest_files=["res://.godot/imported/otter_jump_4.png-918246cfa6c10517e16d6b2b70c2119e.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://xj3ydbeo78sl"
-path="res://.godot/imported/otter_run_2.png-c2cd3420db834f69bbbe1503a0ac5fde.ctex"
+path="res://.godot/imported/otter_run_2.png-8d0f4a057cd499739c2c6f286d753925.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://otter/otter_run_2.png"
-dest_files=["res://.godot/imported/otter_run_2.png-c2cd3420db834f69bbbe1503a0ac5fde.ctex"]
+source_file="res://Assets/otter/otter_run_2.png"
+dest_files=["res://.godot/imported/otter_run_2.png-8d0f4a057cd499739c2c6f286d753925.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://duu0n74ywf8cw"
-path="res://.godot/imported/example-maze.png-4020777a916402473af5cd2338c7e449.ctex"
+path="res://.godot/imported/example-maze.png-de7f3e8ccb841955526ef4fdf904396b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://labyrinth-tiles-v2/example-maze.png"
-dest_files=["res://.godot/imported/example-maze.png-4020777a916402473af5cd2338c7e449.ctex"]
+source_file="res://Assets/labyrinth-tiles-v2/example-maze.png"
+dest_files=["res://.godot/imported/example-maze.png-de7f3e8ccb841955526ef4fdf904396b.ctex"]
 
 [params]
 

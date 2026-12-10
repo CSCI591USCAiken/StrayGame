@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://wvqjg4yftapi"
-path="res://.godot/imported/otter_sleep_5.png-29db226aa7e9ebf68b229b2bc8ce9511.ctex"
+path="res://.godot/imported/otter_sleep_5.png-93afe88e70e9a71a22890ab9937ac44a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://otter/otter_sleep_5.png"
-dest_files=["res://.godot/imported/otter_sleep_5.png-29db226aa7e9ebf68b229b2bc8ce9511.ctex"]
+source_file="res://Assets/otter/otter_sleep_5.png"
+dest_files=["res://.godot/imported/otter_sleep_5.png-93afe88e70e9a71a22890ab9937ac44a.ctex"]
 
 [params]
 

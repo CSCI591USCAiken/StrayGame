@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dl80m2aoorfx1"
-path="res://.godot/imported/example-dungeon.png-3536c40e7ab455ce1f5edb0f2424bff4.ctex"
+path="res://.godot/imported/example-dungeon.png-34ed957c43e2eed74d10735c20889d16.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://labyrinth-tiles-v2/example-dungeon.png"
-dest_files=["res://.godot/imported/example-dungeon.png-3536c40e7ab455ce1f5edb0f2424bff4.ctex"]
+source_file="res://Assets/labyrinth-tiles-v2/example-dungeon.png"
+dest_files=["res://.godot/imported/example-dungeon.png-34ed957c43e2eed74d10735c20889d16.ctex"]
 
 [params]
 

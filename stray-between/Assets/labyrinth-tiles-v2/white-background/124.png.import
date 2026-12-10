@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dp0q33y6uu6yo"
-path="res://.godot/imported/124.png-b31583e6eb0eb6039a175a93f678dc5f.ctex"
+path="res://.godot/imported/124.png-8507b022a0b43ead43c8a5e246526ec3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://labyrinth-tiles-v2/white-background/124.png"
-dest_files=["res://.godot/imported/124.png-b31583e6eb0eb6039a175a93f678dc5f.ctex"]
+source_file="res://Assets/labyrinth-tiles-v2/white-background/124.png"
+dest_files=["res://.godot/imported/124.png-8507b022a0b43ead43c8a5e246526ec3.ctex"]
 
 [params]
 

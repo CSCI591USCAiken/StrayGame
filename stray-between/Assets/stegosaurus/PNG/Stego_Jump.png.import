@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ci2sddkrsbs8o"
-path="res://.godot/imported/Stego_Jump.png-287cd809fe008946a96647b2ffdfee30.ctex"
+path="res://.godot/imported/Stego_Jump.png-4554281ac64959329f9bd7bc230acaed.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://stegosaurus/PNG/Stego_Jump.png"
-dest_files=["res://.godot/imported/Stego_Jump.png-287cd809fe008946a96647b2ffdfee30.ctex"]
+source_file="res://Assets/stegosaurus/PNG/Stego_Jump.png"
+dest_files=["res://.godot/imported/Stego_Jump.png-4554281ac64959329f9bd7bc230acaed.ctex"]
 
 [params]
 

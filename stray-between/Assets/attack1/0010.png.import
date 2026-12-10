@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://phfby36fswuk"
-path="res://.godot/imported/0010.png-496a3eaee55d0519ec5e597b39e1c8f9.ctex"
+path="res://.godot/imported/0010.png-442ed3d69a9778bb253d3ca078b5ab94.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://attack1/0010.png"
-dest_files=["res://.godot/imported/0010.png-496a3eaee55d0519ec5e597b39e1c8f9.ctex"]
+source_file="res://Assets/attack1/0010.png"
+dest_files=["res://.godot/imported/0010.png-442ed3d69a9778bb253d3ca078b5ab94.ctex"]
 
 [params]
 

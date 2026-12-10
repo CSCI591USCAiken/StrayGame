@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dyrcvgk57mt0q"
-path="res://.godot/imported/Cat_Ginger.png-2d7989eea330fc800e8f3bf85b13760e.ctex"
+path="res://.godot/imported/Cat_Ginger.png-3d06339c6cbdb257253599a06f58344b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Cat/Cat_85_Animations/Cat_Ginger.png"
-dest_files=["res://.godot/imported/Cat_Ginger.png-2d7989eea330fc800e8f3bf85b13760e.ctex"]
+source_file="res://Assets/Cat/Cat_85_Animations/Cat_Ginger.png"
+dest_files=["res://.godot/imported/Cat_Ginger.png-3d06339c6cbdb257253599a06f58344b.ctex"]
 
 [params]
 
