@@ -1,5 +1,5 @@
 9cad1ddce9e5a63143ba340c9520626b
-::res://::1796132205
+::res://::1796872377
 11-5-frog.tscn::PackedScene::523438990058518297::1796095571::0::1::::<><><>0<>0<><>::uid://4appx621it::::res://frog_spritesheets/frog_GameBoy_Green_spritesheet.png<>uid://cix7wxcgdqlrs::::res://11_5_frog.gd
 11_5_c.gd::GDScript::7963256082704276463::1796064602::0::1::::<>CharacterBody2D<><>0<>0<><>::
 11_5_c.tscn::PackedScene::1161265985578025000::1796064602::0::1::::<><><>0<>0<><>::uid://dlppwt4ekf344::::res://11_5_c.gd<>uid://bg4s73sswovck::::res://Cat/Cat_85_Animations/Cat_Grey_White.png
@@ -13,13 +13,13 @@
 11_5_q.gd::GDScript::5921516805754263769::1796064602::0::1::::<>CharacterBody2D<><>0<>0<><>::
 11_5_q.tscn::PackedScene::1862231156907712031::1796095571::0::1::::<><><>0<>0<><>::uid://belbmag3ty4dd::::res://Assets/DuckAnimations/idleAnimation.png<>uid://cqmortijdryt2::::res://11_5_q.gd<>uid://4l03f88eut2w::::res://Assets/DuckAnimations/hideAnimation.png<>uid://bbd6chocm8i70::::res://Assets/DuckAnimations/crawlAnimation.png
 11_5_steg.gd::GDScript::4682249265344091749::1796064602::0::1::::<>CharacterBody2D<><>0<>0<><>::
-11_5_steg.tscn::PackedScene::5020974256967148739::1796095571::0::1::::<><><>0<>0<><>::uid://dwxxj27knfngy::::res://stegosaurus/PNG/Stego_Move.png<>uid://b7yd7xjr5mf22::::res://11_5_steg.gd<>uid://c3vhl2n2uts5l::::res://stegosaurus/PNG/Stego_Idle.png<>uid://ci2sddkrsbs8o::::res://stegosaurus/PNG/Stego_Jump.png<>uid://j1hkp2686i8d::::res://stegosaurus/PNG/Stego_Run.png
+11_5_steg.tscn::PackedScene::5020974256967148739::1796155587::0::1::::<><><>0<>0<><>::uid://dwxxj27knfngy::::res://stegosaurus/PNG/Stego_Move.png<>uid://b7yd7xjr5mf22::::res://11_5_steg.gd<>uid://c3vhl2n2uts5l::::res://stegosaurus/PNG/Stego_Idle.png<>uid://ci2sddkrsbs8o::::res://stegosaurus/PNG/Stego_Jump.png<>uid://j1hkp2686i8d::::res://stegosaurus/PNG/Stego_Run.png
 11_5_tri.gd::GDScript::5513154286755508724::1796064602::0::1::::<>CharacterBody2D<><>0<>0<><>::
 11_5_tri.tscn::PackedScene::7519460114351002074::1796095571::0::1::::<><><>0<>0<><>::uid://cksu30sjyaoim::::res://11_5_tri.gd<>uid://weopbd0n3xfa::::res://triceratops/PNG/Tricer_Idle.png<>uid://cl5y02bng1ejk::::res://triceratops/PNG/Tricer_Jump.png<>uid://yobptkeb1fwj::::res://triceratops/PNG/Tricer_Run.png
 backgroung-static.jpg::CompressedTexture2D::1523590052050946435::1796064603::1796064690::1::::<><><>0<>0<>8b0b5d43d8ab067dc73a8341c5a81f08<>res://.godot/imported/backgroung-static.jpg-ce9fde6519dab866b647acbe7173f148.ctex::
 camera_2d.gd::GDScript::6871509919128568719::1796064603::0::1::::<>Camera2D<><>0<>0<><>::
 Cat_Grey.png::CompressedTexture2D::3889084691553996559::1796064602::1796064684::1::::<><><>0<>0<>b90a0ed85b4968a3444ff845c1202dae<>res://.godot/imported/Cat_Grey.png-efe262d7ef3c65dd1170104949792852.ctex::
-export_presets.cfg::TextFile::-1::1796106949::0::1::::<><><>0<>0<><>::
+export_presets.cfg::TextFile::-1::1796155618::0::1::::<><><>0<>0<><>::
 Font.txt::TextFile::-1::1796064602::0::1::::<><><>0<>0<><>::
 FoxSprite-crawl.png::CompressedTexture2D::7908114926509137409::1796064602::1796064684::1::::<><><>0<>0<>5aa713dbb16a85c2912ec977b9699c50<>res://.godot/imported/FoxSprite-crawl.png-687737fe79fb3a100e8c00b925d526e6.ctex::
 FoxSprite-jump.png::CompressedTexture2D::590355460210386980::1796064602::1796064684::1::::<><><>0<>0<>2994ccc282813bc27a047653c526f9fc<>res://.godot/imported/FoxSprite-jump.png-4202bc015583062c0088202918beabc8.ctex::
